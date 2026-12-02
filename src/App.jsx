@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { SITE_CONFIG } from './data/content';
-import PreviewBanner from './components/PreviewBanner';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
 import AboutSection from './components/AboutSection';
@@ -52,7 +51,6 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col overflow-x-hidden">
-      <PreviewBanner />
       <Navbar onWhatsApp={openWhatsApp} />
 
       <main className="flex-1">

@@ -43,7 +43,22 @@ const AccordionGallery = ({
   const firstRunRef = useRef(true);
   const mediaSizeRef = useRef(320);
 
-  const vertical = orientation === 'vertical';
+  const [isMobile, setIsMobile] = useState(() =>
+    typeof window !== 'undefined' && window.matchMedia
+      ? window.matchMedia('(max-width: 639px)').matches
+      : false
+  );
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.matchMedia) return undefined;
+    const mq = window.matchMedia('(max-width: 639px)');
+    const onChange = (e) => setIsMobile(e.matches);
+    setIsMobile(mq.matches);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
+
+  const vertical = orientation === 'vertical' || isMobile;
   const count = items.length;
   const [active, setActive] = useState(Math.min(Math.max(defaultIndex, 0), count - 1));
 
@@ -79,7 +94,8 @@ const AccordionGallery = ({
 
         if (media) {
           const item = items[i] || {};
-          const focusX = item.focusX ?? 50;
+          const focusX = vertical ? 50 : (item.focusX ?? 50);
+          const focusY = vertical ? (item.focusY ?? 50) : 50;
           const drift = Math.max(-1.5, Math.min(1.5, active - i));
           const shift = drift * parallax * mediaSize * 0.06;
           const gray = grayscale ? (isActive ? 0 : 1) : 0;
@@ -87,7 +103,7 @@ const AccordionGallery = ({
             media,
             {
               xPercent: -focusX,
-              yPercent: -50,
+              yPercent: -focusY,
               x: vertical ? 0 : isActive ? 0 : shift,
               y: vertical ? (isActive ? 0 : shift) : 0,
               '--ag-gray': gray,
@@ -190,7 +206,7 @@ const AccordionGallery = ({
         '--ag-text': textColor,
         '--ag-gap': `${gap}px`,
         '--ag-radius': `${radius}px`,
-        height: vertical ? `${Math.round(height * 1.6)}px` : `${height}px`
+        height: vertical ? `${Math.round(height * 1.25)}px` : `${height}px`
       }}
       role="list"
       aria-label="Image accordion gallery"
@@ -198,7 +214,8 @@ const AccordionGallery = ({
       {items.map((item, i) => {
         const isActive = i === active;
         const Tag = item.link ? 'a' : 'div';
-        const focusX = item.focusX ?? 50;
+        const focusX = vertical ? 50 : (item.focusX ?? 50);
+        const focusY = vertical ? (item.focusY ?? 50) : 50;
         return (
           <Tag
             key={i}
@@ -219,7 +236,7 @@ const AccordionGallery = ({
               <span
                 className="ag-panel__media"
                 ref={el => (mediaRefs.current[i] = el)}
-                style={{ left: `${focusX}%` }}
+                style={{ left: `${focusX}%`, top: `${focusY}%` }}
               >
                 <img
                   src={item.image}

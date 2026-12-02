@@ -11,10 +11,11 @@ const PILLAR_ICONS = {
 
 export default function AboutSection() {
   return (
-    <section id="sobre-mi" className="py-12 lg:py-24 border-t border-sandDark/50">
-      <div className="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-        <Reveal className="lg:col-span-5 relative max-w-xs sm:max-w-sm lg:max-w-none mx-auto w-full">
-          <div className="relative w-4/5 rounded-3xl overflow-hidden shadow-soft border-4 border-white aspect-[4/3] sm:aspect-[3/4] bg-sand">
+    <section id="sobre-mi" className="py-8 md:py-16 lg:py-24 border-t border-sandDark/50">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-14 items-center">
+        {/* Collage solo visible en tablet/escritorio (>= 768px) */}
+        <Reveal className="hidden md:block lg:col-span-5 relative max-w-sm lg:max-w-none mx-auto w-full">
+          <div className="relative w-4/5 rounded-3xl overflow-hidden shadow-soft border-4 border-white aspect-[3/4] bg-sand">
             <img
               src="/images/joennys-consulta.jpg"
               alt="Retrato cercano de Joennys Travez"
@@ -26,7 +27,7 @@ export default function AboutSection() {
             />
           </div>
 
-          <div className="w-1/2 sm:w-3/5 rounded-2xl overflow-hidden shadow-card border-4 border-cream aspect-square bg-sand ml-auto -mt-16 sm:-mt-28 lg:-mt-36 relative z-10">
+          <div className="hidden md:block w-3/5 rounded-2xl overflow-hidden shadow-card border-4 border-cream aspect-square bg-sand ml-auto -mt-28 lg:-mt-36 relative z-10">
             <img
               src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=85"
               alt="Ambiente de consulta cálido"
@@ -40,22 +41,59 @@ export default function AboutSection() {
         </Reveal>
 
         <Reveal className="lg:col-span-7 space-y-4 sm:space-y-6">
-          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
-            Conóceme
-          </span>
-          <BlurText
-            as="h2"
-            text="Hola, soy Joennys Travez"
-            effect="blur"
-            animateBy="words"
-            direction="top"
-            trigger="view"
-            delay={100}
-            stepDuration={0.35}
-            blur={10}
-            distance={30}
-            className="font-serif text-2xl sm:text-4xl font-semibold text-espresso leading-tight"
-          />
+          {/* Encabezado compacto con foto integrada en móvil (< 768px) */}
+          <div className="flex md:hidden items-center gap-4">
+            <img
+              src="/images/joennys-consulta.jpg"
+              alt="Retrato cercano de Joennys Travez"
+              className="w-28 h-36 rounded-2xl object-cover object-top shrink-0 shadow-soft border-2 border-white bg-sand"
+              onError={(e) => {
+                e.currentTarget.src =
+                  'https://placehold.co/224x288/F2EBE3/4A3B32?text=Joennys';
+              }}
+            />
+            <div className="min-w-0">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-terracotta">
+                Sobre mí
+              </span>
+              <BlurText
+                as="h2"
+                text="Hola, soy Joennys Travez"
+                effect="blur"
+                animateBy="words"
+                direction="top"
+                trigger="view"
+                delay={100}
+                stepDuration={0.35}
+                blur={10}
+                distance={30}
+                className="font-serif text-2xl font-semibold text-espresso leading-tight mt-1"
+              />
+              <p className="text-xs text-taupe mt-1.5 font-medium">
+                Psicóloga · Sexóloga · Terapia de Pareja
+              </p>
+            </div>
+          </div>
+
+          {/* Encabezado escritorio/tablet */}
+          <div className="hidden md:block space-y-2">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
+              Conóceme
+            </span>
+            <BlurText
+              as="h2"
+              text="Hola, soy Joennys Travez"
+              effect="blur"
+              animateBy="words"
+              direction="top"
+              trigger="view"
+              delay={100}
+              stepDuration={0.35}
+              blur={10}
+              distance={30}
+              className="font-serif text-3xl sm:text-4xl font-semibold text-espresso leading-tight"
+            />
+          </div>
 
           <div className="space-y-3 sm:space-y-4 text-taupe leading-relaxed text-sm sm:text-base">
             <p>

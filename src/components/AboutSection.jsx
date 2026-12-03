@@ -14,7 +14,7 @@ export default function AboutSection() {
   const [expanded, setExpanded] = useState(false);
 
   return (
-    <section id="sobre-mi" className="py-8 md:py-16 lg:py-24 border-t border-sandDark/40">
+    <section id="sobre-mi" className="py-8 md:py-16 lg:py-24 bg-[#FCFAF7]">
       <div className="max-w-6xl mx-auto px-4 sm:px-8">
         {/* Móvil (< 768px): tarjeta blanca compacta horizontal */}
         <Reveal className="md:hidden bg-white rounded-3xl p-5 shadow-sm border border-sandDark/70">

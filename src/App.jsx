@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { SITE_CONFIG } from './data/content';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
+import ApproachBanner from './components/ApproachBanner';
 import AboutSection from './components/AboutSection';
 import ServicesSection from './components/ServicesSection';
 import ModalitiesSection from './components/ModalitiesSection';
@@ -55,8 +56,9 @@ export default function App() {
 
       <main className="flex-1">
         <HeroSection onWhatsApp={openWhatsApp} />
-        <AboutSection />
         <ServicesSection onWhatsApp={openWhatsApp} />
+        <AboutSection />
+        <ApproachBanner />
         <ModalitiesSection onWhatsApp={openWhatsApp} />
         <GalleryQuoteSection onWhatsApp={openWhatsApp} />
         <FaqSection />

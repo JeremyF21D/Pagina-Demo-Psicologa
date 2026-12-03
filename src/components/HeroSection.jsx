@@ -76,7 +76,7 @@ export default function HeroSection({ onWhatsApp }) {
               onClick={() =>
                 onWhatsApp('Hola Joennys, me gustaría agendar mi primera sesión de consulta.')
               }
-              className="w-full flex items-center justify-center gap-2 whitespace-nowrap bg-terracotta hover:bg-terracottaDark text-white text-sm font-medium py-3.5 px-4 rounded-full shadow-card transition-all cursor-pointer"
+              className="w-full flex items-center justify-center gap-2 whitespace-nowrap bg-terracotta hover:bg-terracottaDark text-white text-sm font-medium py-3.5 px-4 rounded-full shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] cursor-pointer"
             >
               <span>Agendar por WhatsApp</span>
               <MessageCircle className="w-4 h-4 shrink-0" />
@@ -151,7 +151,7 @@ export default function HeroSection({ onWhatsApp }) {
               onClick={() =>
                 onWhatsApp('Hola Joennys, me gustaría agendar mi primera consulta.')
               }
-              className="inline-flex items-center justify-center gap-2 bg-[#581622] hover:bg-terracottaDark text-white rounded-full py-3.5 px-7 font-medium shadow-md hover:-translate-y-0.5 transition-all cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-[#581622] hover:bg-terracottaDark text-white rounded-full py-3.5 px-7 font-medium shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] cursor-pointer"
             >
               <span>Agendar primera consulta • WhatsApp</span>
               <MessageCircle className="w-4 h-4 shrink-0" />
@@ -159,7 +159,7 @@ export default function HeroSection({ onWhatsApp }) {
 
             <a
               href="#modalidades"
-              className="inline-flex items-center justify-center gap-2 bg-[#F8EEED] hover:bg-[#EADAD4] text-[#581622] border border-sandDark rounded-full py-3.5 px-7 font-medium transition-all"
+              className="inline-flex items-center justify-center gap-2 bg-[#F8EEED] hover:bg-[#EADAD4] text-[#581622] border border-sandDark rounded-full py-3.5 px-7 font-medium transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]"
             >
               <span>Ver planes y modalidades</span>
             </a>

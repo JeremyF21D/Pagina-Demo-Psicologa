@@ -12,7 +12,7 @@ const SERVICE_ICONS = {
 
 export default function ServicesSection({ onWhatsApp }) {
   return (
-    <section id="servicios" className="py-10 md:py-16 lg:py-24">
+    <section id="servicios" className="py-10 md:py-16 lg:py-24 bg-[#F8EEED] border-y border-[#581622]/10">
       <div className="max-w-6xl mx-auto px-4 sm:px-8">
         <Reveal className="text-center max-w-2xl mx-auto mb-7 sm:mb-12">
           <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold">
@@ -39,10 +39,10 @@ export default function ServicesSection({ onWhatsApp }) {
             return (
               <Reveal
                 key={service.title}
-                className="bg-[#F8EEED] rounded-2xl sm:rounded-3xl p-4 md:p-6 border border-sandDark shadow-soft hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+                className="group bg-white rounded-2xl sm:rounded-3xl p-4 md:p-6 border border-[#581622]/10 shadow-soft transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg hover:border-[#581622]/30 flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-white text-gold flex items-center justify-center mb-3 sm:mb-5 shadow-sm border border-sandDark/50">
+                  <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-[#F8EEED] text-gold group-hover:scale-105 group-hover:bg-[#581622] group-hover:text-white transition-all duration-300 flex items-center justify-center mb-3 sm:mb-5 shadow-sm border border-[#581622]/10">
                     <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
                   </div>
                   <h3 className="font-serif text-sm sm:text-lg font-semibold text-terracotta mb-1.5 sm:mb-2.5 leading-snug">

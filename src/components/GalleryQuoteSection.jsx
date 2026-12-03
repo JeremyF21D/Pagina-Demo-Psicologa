@@ -6,7 +6,7 @@ import Reveal from './Reveal';
 
 export default function GalleryQuoteSection({ onWhatsApp }) {
   return (
-    <section className="py-12 lg:py-24 bg-sand/70 border-y border-sandDark/60">
+    <section className="py-12 lg:py-24 bg-[#F8EEED]/70 border-y border-[#581622]/10">
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
         <Reveal className="mb-10 sm:mb-14">
           <AccordionGallery
@@ -48,7 +48,7 @@ export default function GalleryQuoteSection({ onWhatsApp }) {
               onClick={() =>
                 onWhatsApp('Hola Joennys, visité tu página web y me gustaría agendar una consulta.')
               }
-              className="inline-flex items-center gap-2.5 bg-terracotta hover:bg-terracottaDark text-white font-medium px-8 py-4 rounded-full shadow-card transition-all cursor-pointer"
+              className="inline-flex items-center gap-2.5 bg-terracotta hover:bg-terracottaDark text-white font-medium px-8 py-4 rounded-full shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] cursor-pointer"
             >
               <MessageCircle className="w-5 h-5" />
               <span>Hablemos por WhatsApp</span>

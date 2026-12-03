@@ -48,7 +48,7 @@ export default function ModalitiesSection({ onWhatsApp }) {
   };
 
   return (
-    <section id="modalidades" className="py-12 lg:py-24">
+    <section id="modalidades" className="py-12 lg:py-24 bg-[#F4ECEA]">
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
         <Reveal className="text-center max-w-2xl mx-auto mb-6 lg:mb-16">
           <span className="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
@@ -84,8 +84,8 @@ export default function ModalitiesSection({ onWhatsApp }) {
                 key={plan.title}
                 className={
                   plan.featured
-                    ? 'w-[82vw] max-w-[320px] lg:w-auto lg:max-w-none snap-center shrink-0 lg:shrink order-first lg:order-none relative bg-cream rounded-3xl p-5 lg:p-8 border-2 border-terracotta shadow-card lg:-translate-y-4 flex flex-col justify-between'
-                    : 'w-[82vw] max-w-[320px] lg:w-auto lg:max-w-none snap-center shrink-0 lg:shrink bg-white rounded-3xl p-5 lg:p-8 border border-sandDark shadow-soft flex flex-col justify-between'
+                    ? 'w-[82vw] max-w-[320px] lg:w-auto lg:max-w-none snap-center shrink-0 lg:shrink order-first lg:order-none relative bg-white rounded-3xl p-5 lg:p-8 border-2 border-terracotta shadow-card lg:-translate-y-4 transition-all duration-300 ease-out hover:-translate-y-1 lg:hover:-translate-y-5 hover:shadow-lg flex flex-col justify-between'
+                    : 'w-[82vw] max-w-[320px] lg:w-auto lg:max-w-none snap-center shrink-0 lg:shrink bg-white rounded-3xl p-5 lg:p-8 border border-[#581622]/10 shadow-soft transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg hover:border-[#581622]/30 flex flex-col justify-between'
                 }
               >
                 {plan.featured && plan.featuredTag && (
@@ -158,8 +158,8 @@ export default function ModalitiesSection({ onWhatsApp }) {
                   onClick={() => onWhatsApp(plan.whatsappMessage)}
                   className={
                     plan.featured
-                      ? 'w-full py-3.5 sm:py-4 px-5 rounded-full bg-terracotta hover:bg-terracottaDark text-white font-semibold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer'
-                      : 'w-full py-3 sm:py-3.5 px-5 rounded-full border-2 border-terracotta text-terracotta hover:bg-terracotta hover:text-white font-semibold text-sm transition-all cursor-pointer'
+                      ? 'w-full py-3.5 sm:py-4 px-5 rounded-full bg-terracotta hover:bg-terracottaDark text-white font-semibold text-sm shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] cursor-pointer'
+                      : 'w-full py-3 sm:py-3.5 px-5 rounded-full border-2 border-terracotta text-terracotta hover:bg-terracotta hover:text-white font-semibold text-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] cursor-pointer'
                   }
                 >
                   {plan.ctaLabel}

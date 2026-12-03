@@ -12,7 +12,7 @@ export default function FaqSection() {
   };
 
   return (
-    <section id="preguntas" className="py-12 lg:py-24">
+    <section id="preguntas" className="py-12 lg:py-24 bg-[#FCFAF7]">
       <div className="max-w-3xl mx-auto px-5 sm:px-8">
         <Reveal className="text-center mb-8 sm:mb-12">
           <span className="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">

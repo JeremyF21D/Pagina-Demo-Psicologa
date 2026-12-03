@@ -31,7 +31,7 @@ export default function Navbar({ onWhatsApp }) {
             onClick={() =>
               onWhatsApp('Hola Joennys, me gustaría solicitar información para agendar una consulta.')
             }
-            className="inline-flex items-center gap-1.5 sm:gap-2 bg-terracotta hover:bg-terracottaDark text-white text-xs sm:text-sm font-medium px-4 py-2 sm:px-5 sm:py-2.5 rounded-full shadow-sm hover:shadow transition-all cursor-pointer whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 sm:gap-2 bg-terracotta hover:bg-terracottaDark text-white text-xs sm:text-sm font-medium px-4 py-2 sm:px-5 sm:py-2.5 rounded-full shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] cursor-pointer whitespace-nowrap"
           >
             <MessageCircle className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
             <span>

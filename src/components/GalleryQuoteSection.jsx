@@ -14,9 +14,9 @@ export default function GalleryQuoteSection({ onWhatsApp }) {
             defaultIndex={1}
             expandRatio={0.52}
             trigger="hover"
-            accentColor="#C59B87"
-            overlayColor="#4A3B32"
-            textColor="#FAF7F4"
+            accentColor="#581622"
+            overlayColor="#251216"
+            textColor="#FCFAF7"
             height={440}
             gap={12}
             radius={20}

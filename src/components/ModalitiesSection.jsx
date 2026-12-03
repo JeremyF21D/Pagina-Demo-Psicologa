@@ -103,7 +103,7 @@ export default function ModalitiesSection({ onWhatsApp }) {
                     <span
                       className={`text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full break-words ${
                         plan.featured
-                          ? 'text-terracotta bg-terracotta/12'
+                          ? 'text-terracotta bg-wineTint'
                           : 'text-taupe bg-sand'
                       }`}
                     >

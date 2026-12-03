@@ -32,8 +32,8 @@
   outline: none;
   transform-style: preserve-3d;
   transform-origin: center center;
-  background: #4A3B32;
-  box-shadow: 0 10px 30px -18px rgba(74, 59, 50, 0.55);
+  background: #251216;
+  box-shadow: 0 10px 30px -18px rgba(37, 18, 22, 0.55);
   will-change: flex-grow, transform;
   -webkit-tap-highlight-color: transparent;
 }
@@ -41,7 +41,7 @@
 .ag-panel:focus-visible {
   box-shadow:
     0 0 0 2px var(--ag-accent),
-    0 10px 30px -18px rgba(74, 59, 50, 0.55);
+    0 10px 30px -18px rgba(37, 18, 22, 0.55);
 }
 
 .ag-panel__frame {

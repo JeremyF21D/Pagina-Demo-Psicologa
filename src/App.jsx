@@ -54,7 +54,7 @@ export default function App() {
       <Navbar onWhatsApp={openWhatsApp} />
 
       <main className="flex-1">
-        <HeroSection />
+        <HeroSection onWhatsApp={openWhatsApp} />
         <AboutSection />
         <ServicesSection onWhatsApp={openWhatsApp} />
         <ModalitiesSection onWhatsApp={openWhatsApp} />

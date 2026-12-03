@@ -1,7 +1,7 @@
 export const SITE_CONFIG = {
   brandName: 'Joennys Travez',
-  subtitle: 'Psicología & Sexología',
-  fullTitle: 'Psicóloga · Sexóloga · Terapia de Pareja',
+  subtitle: 'psicología · sexología',
+  fullTitle: 'Psicóloga y Sexóloga Clínica',
   handle: '@joennys_travez',
   tiktokUrl: 'https://www.tiktok.com/@joennys_travez',
   // Cuando tengas el número real (ej. '584120000000'), colócalo aquí para abrir wa.me directamente.
@@ -35,31 +35,31 @@ export const PILLARS = [
 
 export const SERVICES = [
   {
-    icon: 'Flame',
+    icon: 'Flower2',
     title: 'Terapia Sexual Individual',
     description:
-      'Supera bloqueos, disminución del deseo, ansiedad ante el desempeño o dificultades íntimas desde el autoconocimiento y la confianza.',
+      'Supera bloqueos, deseo disminuido o ansiedad íntima desde el autoconocimiento.',
     whatsappMessage: 'Hola Joennys, me gustaría información sobre Terapia Sexual Individual.',
   },
   {
-    icon: 'Heart',
+    icon: 'HeartHandshake',
     title: 'Terapia de Pareja',
     description:
-      'Fortalezcan la comunicación, salgan de la rutina, sanen heridas tras crisis o infidelidades y reconecten emocional y físicamente.',
+      'Fortalezcan la comunicación, sanen heridas y reconecten emocional y físicamente.',
     whatsappMessage: 'Hola Joennys, nos gustaría información sobre Terapia de Pareja.',
   },
   {
-    icon: 'Sun',
-    title: 'Psicoterapia Individual',
+    icon: 'Sparkles',
+    title: 'Gestión Emocional & Autoestima',
     description:
-      'Gestión de ansiedad, fortalecimiento de autoestima, dependencia emocional, duelos afectivos y desarrollo del amor propio.',
-    whatsappMessage: 'Hola Joennys, me gustaría información sobre Psicoterapia Individual.',
+      'Ansiedad, dependencia emocional, duelos afectivos y amor propio.',
+    whatsappMessage: 'Hola Joennys, me gustaría información sobre Gestión Emocional y Autoestima.',
   },
   {
-    icon: 'Compass',
-    title: 'Orientación y Educación Sexual',
+    icon: 'BookOpen',
+    title: 'Orientación & Educación',
     description:
-      'Asesoría puntual y cercana para resolver inquietudes sobre bienestar íntimo, placer saludable y etapas de cambio personal.',
+      'Asesoría cercana sobre bienestar íntimo, placer saludable y cambio personal.',
     whatsappMessage: 'Hola Joennys, me gustaría información sobre Orientación y Educación Sexual.',
   },
 ];

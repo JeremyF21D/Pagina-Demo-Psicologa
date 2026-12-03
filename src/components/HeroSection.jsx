@@ -1,32 +1,52 @@
-import { Lock, Sparkles, Video } from 'lucide-react';
+import { Laptop, Lock, MapPin, MessageCircle, Sparkles, Video } from 'lucide-react';
 import BlurText from './BlurText';
 import Reveal from './Reveal';
 
-export default function HeroSection() {
+export default function HeroSection({ onWhatsApp }) {
   return (
-    <section className="relative overflow-hidden pt-6 pb-8 sm:pt-10 sm:pb-12 lg:pt-16 lg:pb-24">
-      <div className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-sand/80 blur-3xl" />
-      <div className="pointer-events-none absolute top-1/2 -left-24 w-72 h-72 rounded-full bg-terracotta/10 blur-3xl" />
+    <section className="relative overflow-hidden bg-cream pt-4 pb-10 md:pt-8 md:pb-0">
+      {/* VISTA MÓVIL (< 768px): Silueta sin fondo con formas geométricas + tarjeta blanca flotante */}
+      <div className="md:hidden max-w-sm mx-auto px-4">
+        <Reveal className="relative w-full h-72 overflow-hidden">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 400 300"
+            preserveAspectRatio="none"
+            className="pointer-events-none absolute inset-0 w-full h-full z-0"
+          >
+            <polygon points="80,300 220,20 390,20 390,300" fill="#EADAD4" />
+            <polygon points="10,300 160,115 395,215 395,300" fill="#581622" />
+          </svg>
+          <img
+            src="/images/joennys-sin-fondo.png"
+            alt="Joennys Travez - Psicóloga y Sexóloga Clínica"
+            className="mx-auto h-full w-auto object-contain object-bottom relative z-10 block"
+          />
+        </Reveal>
 
-      <div className="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center">
-        <Reveal className="lg:col-span-7 space-y-4 sm:space-y-6 text-center lg:text-left">
+        <Reveal className="bg-white rounded-3xl p-5 shadow-lg border border-sandDark/50 -mt-6 relative z-20 w-full space-y-3.5 text-center">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-cream border border-sandDark text-[11px] font-semibold tracking-[0.14em] uppercase text-terracotta">
+            <Sparkles className="w-3.5 h-3.5 text-gold shrink-0" />
+            <span>Psicóloga · Sexóloga Clínica</span>
+          </div>
+
           <BlurText
             as="h1"
-            text="Conecta con el amor, tu plenitud y contigo mismo."
+            text="Espacio seguro para tu intimidad y tus relaciones."
             effect="blur"
             animateBy="words"
             direction="top"
             trigger="load"
-            delay={90}
+            delay={85}
             stepDuration={0.35}
             blur={10}
-            distance={35}
-            className="justify-center lg:justify-start font-serif text-3xl sm:text-5xl lg:text-[54px] font-semibold text-espresso leading-[1.14] tracking-tight"
+            distance={30}
+            className="justify-center font-serif text-[28px] sm:text-4xl font-semibold text-espresso leading-[1.14] tracking-tight"
           />
 
           <BlurText
             as="p"
-            text="Un espacio seguro, confidencial y libre de juicios para sanar tus vínculos, transformar tu intimidad y recuperar tu bienestar emocional con acompañamiento profesional."
+            text="Terapia sexual, individual y de pareja con Joennys Travez. Sin tabúes, sin juicios, con absoluta confidencialidad."
             effect="blur"
             animateBy="words"
             direction="top"
@@ -35,45 +55,155 @@ export default function HeroSection() {
             stepDuration={0.3}
             blur={8}
             distance={20}
-            className="justify-center lg:justify-start text-sm sm:text-lg text-taupe leading-relaxed max-w-2xl mx-auto lg:mx-0"
+            className="justify-center text-sm text-taupe leading-relaxed"
           />
 
-          <div className="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-x-4 sm:gap-x-5 gap-y-1.5 text-xs sm:text-sm text-taupe font-medium">
+          <div className="pt-0.5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-xs text-taupe font-medium">
             <span className="inline-flex items-center gap-1.5">
-              <Lock className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-terracotta" />
+              <Lock className="w-3.5 h-3.5 text-gold" />
               100% Confidencial
             </span>
             <span className="text-sandDark">•</span>
             <span className="inline-flex items-center gap-1.5">
-              <Video className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-terracotta" />
-              Atención Online y Presencial
+              <Laptop className="w-3.5 h-3.5 text-gold" />
+              Online y Presencial
             </span>
+          </div>
+
+          <div className="pt-1">
+            <button
+              type="button"
+              onClick={() =>
+                onWhatsApp('Hola Joennys, me gustaría agendar mi primera sesión de consulta.')
+              }
+              className="w-full flex items-center justify-center gap-2 whitespace-nowrap bg-terracotta hover:bg-terracottaDark text-white text-sm font-medium py-3.5 px-4 rounded-full shadow-card transition-all cursor-pointer"
+            >
+              <span>Agendar por WhatsApp</span>
+              <MessageCircle className="w-4 h-4 shrink-0" />
+            </button>
+          </div>
+        </Reveal>
+      </div>
+
+      {/* FORMAS GEOMÉTRICAS DE FONDO EN ESCRITORIO (>= 768px) */}
+      <div
+        aria-hidden="true"
+        className="hidden md:block absolute right-0 bottom-0 top-0 w-1/2 overflow-hidden pointer-events-none z-0"
+      >
+        <svg
+          viewBox="0 0 800 720"
+          preserveAspectRatio="none"
+          className="w-full h-full"
+        >
+          {/* Forma poligonal / flecha angular en arena suave */}
+          <polygon
+            points="210,720 490,40 800,40 800,720"
+            fill="#EADAD4"
+          />
+          {/* Forma poligonal angular amplia en vinotinto que cruza */}
+          <polygon
+            points="60,720 350,240 800,470 800,720"
+            fill="#581622"
+          />
+        </svg>
+      </div>
+
+      {/* VISTA ESCRITORIO (>= 768px) */}
+      <div className="hidden md:flex max-w-6xl mx-auto px-8 items-stretch justify-between gap-6 relative z-10">
+        {/* Columna izquierda */}
+        <Reveal className="relative z-10 self-center max-w-xl py-12 lg:py-16">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sand/80 border border-sandDark text-[11px] font-semibold tracking-[0.16em] uppercase text-terracotta mb-5">
+            <Sparkles className="w-3.5 h-3.5 text-gold shrink-0" />
+            <span>Psicóloga · Sexóloga Clínica</span>
+          </div>
+
+          <BlurText
+            as="h1"
+            text="Espacio seguro para tu intimidad y tus relaciones."
+            effect="blur"
+            animateBy="words"
+            direction="top"
+            trigger="load"
+            delay={85}
+            stepDuration={0.35}
+            blur={10}
+            distance={30}
+            className="justify-start font-serif text-5xl lg:text-6xl font-semibold text-[#251216] leading-tight mb-4"
+          />
+
+          <BlurText
+            as="p"
+            text="Terapia sexual, individual y de pareja con Joennys Travez. Sin tabúes, sin juicios, con absoluta confidencialidad."
+            effect="blur"
+            animateBy="words"
+            direction="top"
+            trigger="load"
+            delay={35}
+            stepDuration={0.3}
+            blur={8}
+            distance={20}
+            className="justify-start text-lg text-taupe leading-relaxed mb-8 max-w-lg"
+          />
+
+          <div className="flex flex-wrap items-center gap-4">
+            <button
+              type="button"
+              onClick={() =>
+                onWhatsApp('Hola Joennys, me gustaría agendar mi primera consulta.')
+              }
+              className="inline-flex items-center justify-center gap-2 bg-[#581622] hover:bg-terracottaDark text-white rounded-full py-3.5 px-7 font-medium shadow-md hover:-translate-y-0.5 transition-all cursor-pointer"
+            >
+              <span>Agendar primera consulta • WhatsApp</span>
+              <MessageCircle className="w-4 h-4 shrink-0" />
+            </button>
+
+            <a
+              href="#modalidades"
+              className="inline-flex items-center justify-center gap-2 bg-[#F8EEED] hover:bg-[#EADAD4] text-[#581622] border border-sandDark rounded-full py-3.5 px-7 font-medium transition-all"
+            >
+              <span>Ver planes y modalidades</span>
+            </a>
+          </div>
+
+          {/* Barra inferior de datos */}
+          <div className="bg-white/80 backdrop-blur-sm border border-sandDark/70 py-4 px-6 rounded-2xl flex flex-wrap lg:flex-nowrap gap-5 lg:gap-7 items-center mt-8 shadow-sm">
+            <div className="flex items-center gap-2.5">
+              <Lock className="w-4 h-4 text-gold shrink-0" />
+              <div className="leading-tight">
+                <p className="text-xs font-semibold text-espresso">100% Confidencial</p>
+                <p className="text-[11px] text-taupe">Ética y privacidad absoluta</p>
+              </div>
+            </div>
+
+            <span className="hidden lg:block w-px h-7 bg-sandDark" />
+
+            <div className="flex items-center gap-2.5">
+              <Video className="w-4 h-4 text-gold shrink-0" />
+              <div className="leading-tight">
+                <p className="text-xs font-semibold text-espresso">Modalidad Online</p>
+                <p className="text-[11px] text-taupe">Desde cualquier lugar</p>
+              </div>
+            </div>
+
+            <span className="hidden lg:block w-px h-7 bg-sandDark" />
+
+            <div className="flex items-center gap-2.5">
+              <MapPin className="w-4 h-4 text-gold shrink-0" />
+              <div className="leading-tight">
+                <p className="text-xs font-semibold text-espresso">Consulta Presencial</p>
+                <p className="text-[11px] text-taupe">Espacio seguro</p>
+              </div>
+            </div>
           </div>
         </Reveal>
 
-        <Reveal className="hidden md:block lg:col-span-5 relative mx-auto w-full max-w-md lg:max-w-none">
-          <div className="relative rounded-3xl overflow-hidden shadow-card border-4 border-white bg-sand aspect-[4/3] h-64 sm:h-72 lg:h-auto lg:aspect-[4/5]">
-            <img
-              src="/images/joennys-hero.jpg"
-              alt="Joennys Travez - Psicóloga y Sexóloga"
-              className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700"
-              onError={(e) => {
-                e.currentTarget.src =
-                  'https://placehold.co/600x750/F2EBE3/4A3B32?text=Foto+Principal+Joennys';
-              }}
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-espresso/40 via-transparent to-transparent" />
-          </div>
-
-          <div className="hidden sm:flex absolute -bottom-5 left-4 right-4 sm:right-auto sm:-left-6 bg-cream/95 backdrop-blur-md border border-sandDark rounded-2xl p-4 shadow-soft items-center gap-3.5 max-w-xs mx-auto sm:mx-0">
-            <div className="w-11 h-11 rounded-xl bg-terracotta/15 text-terracotta flex items-center justify-center shrink-0">
-              <Sparkles className="w-5 h-5" />
-            </div>
-            <div>
-              <p className="text-xs font-semibold text-espresso">Espacio libre de tabúes</p>
-              <p className="text-xs text-taupe mt-0.5">+500 sesiones acompañadas con calidez</p>
-            </div>
-          </div>
+        {/* Columna derecha: silueta recortada sin contenedor ni bordes, alineada abajo */}
+        <Reveal className="relative z-10 self-end mt-auto shrink-0 bg-transparent border-0 shadow-none rounded-none flex items-end justify-end">
+          <img
+            src="/images/joennys-sin-fondo.png"
+            alt="Joennys Travez - Psicóloga y Sexóloga Clínica"
+            className="h-[520px] lg:h-[600px] w-auto object-contain object-bottom block bg-transparent border-0 shadow-none rounded-none"
+          />
         </Reveal>
       </div>
     </section>

@@ -3,7 +3,7 @@ import { NAV_LINKS, SITE_CONFIG } from '../data/content';
 
 export default function Footer({ onWhatsApp, onShowToast }) {
   return (
-    <footer className="bg-espresso text-cream pt-16 pb-10">
+    <footer className="bg-terracotta text-cream pt-14 pb-10">
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
         <div className="flex flex-col md:flex-row items-center md:items-start justify-between gap-10 pb-12 border-b border-cream/15 text-center md:text-left">
           <div className="max-w-sm">
@@ -43,7 +43,7 @@ export default function Footer({ onWhatsApp, onShowToast }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="TikTok de Joennys Travez"
-                className="w-10 h-10 rounded-full bg-cream/10 hover:bg-terracotta text-cream flex items-center justify-center transition-colors"
+                className="w-10 h-10 rounded-full bg-cream/10 hover:bg-terracottaDark text-cream flex items-center justify-center transition-colors"
               >
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
@@ -57,7 +57,7 @@ export default function Footer({ onWhatsApp, onShowToast }) {
                   onShowToast('Aquí enlazaremos su perfil oficial de Instagram');
                 }}
                 aria-label="Instagram de Joennys Travez"
-                className="w-10 h-10 rounded-full bg-cream/10 hover:bg-terracotta text-cream flex items-center justify-center transition-colors"
+                className="w-10 h-10 rounded-full bg-cream/10 hover:bg-terracottaDark text-cream flex items-center justify-center transition-colors"
               >
                 <Instagram className="w-4 h-4" />
               </a>
@@ -68,7 +68,7 @@ export default function Footer({ onWhatsApp, onShowToast }) {
                   onWhatsApp('Hola Joennys, me gustaría solicitar información sobre tus consultas.')
                 }
                 aria-label="WhatsApp"
-                className="w-10 h-10 rounded-full bg-cream/10 hover:bg-terracotta text-cream flex items-center justify-center transition-colors cursor-pointer"
+                className="w-10 h-10 rounded-full bg-cream/10 hover:bg-terracottaDark text-cream flex items-center justify-center transition-colors cursor-pointer"
               >
                 <MessageCircle className="w-4 h-4" />
               </button>
